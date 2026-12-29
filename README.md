@@ -1,157 +1,229 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="B Vijay: Machine Learning and Software Engineering. I build to understand." width="100%" />
+<img src="./assets/banner.svg" alt="B. Vijay — Machine Learning and Software Engineering" width="100%" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bvijay111-0A66C2?style=flat-square)](https://linkedin.com/in/bvijay111/)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bvijaykrishnabvk@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-490%2B_solved-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/_vijay_krishna_1/)
+<a href="https://linkedin.com/in/bvijay111/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:bvijaykrishnabvk@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://leetcode.com/u/_vijay_krishna_1/">
+  <img src="https://img.shields.io/badge/LeetCode-490%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+</a>
+
+<br/><br/>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=55D6BE&center=true&vCenter=true&width=720&lines=Machine+Learning+%7C+Software+Engineering;I+enjoy+turning+ideas+into+working+systems.;Build+with+curiosity.+Solve+with+reasoning."
+  alt="Machine Learning, Software Engineering, and building real-world solutions"
+/>
 
 </div>
 
+---
+
 ## About
 
-I’m a Computer Science undergraduate at Lovely Professional University (B.Tech, expected 2028), working where **machine learning** meets **software engineering**.
+I'm **B. Vijay**, a Computer Science undergraduate at **Lovely Professional University** (B.Tech, 2024–Present), interested in the intersection of **Machine Learning and Software Engineering**.
 
-A model is only useful once it is part of something people can run, so my projects go past the notebook: detection pipelines, APIs, interfaces and the logic that turns a prediction into an action. Alongside them, I keep sharpening the fundamentals (algorithms, operating systems, databases, networks and system design) because they decide whether software holds up.
+I enjoy taking an idea beyond the concept stage: understanding the problem, exploring the right approach, building the model or application, connecting the components, and improving the result through testing. My projects span computer vision, AI-powered applications, full-stack development, and core computer science.
+
+Alongside building projects, I keep strengthening the fundamentals that make software dependable: **data structures and algorithms, object-oriented programming, databases, operating systems, computer networks, and system design**.
+
+- I like building practical projects that address clearly defined problems.
+- I'm interested in making ML systems useful through APIs, interfaces, and real application workflows.
+- I value clear reasoning, experimentation, iteration, and learning from failures.
 
 ## Featured Projects
 
-### 01 · Metro Platform Safety Monitoring
-`In progress · August 2026 – present`
+### 01 · AI-Powered Metro Platform Safety Monitoring
 
-**Problem.** A passenger stepping past the yellow line can be in danger before anyone on the platform notices.
+`Computer Vision` `Object Detection` `Real-time Monitoring` `In progress`
 
-**Approach.** A computer vision system that detects and tracks people, checks their position against platform safety zones and triggers a real-time audio warning on a violation.
+A safety-monitoring concept designed to detect passengers crossing designated platform safety boundaries and trigger real-time audio warnings.
 
-- Person detection with **YOLO** and tracking with **ByteTrack**, reaching 95%+ detection accuracy
-- Rule-based track-line monitoring for unauthorised yellow-line crossings
-- Built to support automated, continuous platform monitoring
+- Uses **YOLO** for person detection and **ByteTrack** for tracking.
+- Applies rule-based track-line monitoring to identify unauthorised yellow-line crossings.
+- Reports **95%+ person-detection accuracy** as stated in the project evaluation; this is not a claim of 95% end-to-end violation-detection accuracy.
+- Designed to support continuous platform-zone monitoring and timely safety alerts.
 
-**Stack:** Python · OpenCV · TensorFlow / PyTorch · YOLO · FastAPI · React
+**Stack:** Python · OpenCV · YOLO · ByteTrack · TensorFlow / PyTorch · FastAPI · React
 
-[Repository →](REPLACE_WITH_METRO_REPO_URL)
-
----
-
-### 02 · Vitalis AI: Personal Wellness Analyzer
-`April 2026 – June 2026`
-
-**Problem.** Skin, nutrition and body vitals are usually assessed in separate places, with no combined picture.
-
-**Approach.** One platform with three analysis engines that returns classifications, health scores and personalised wellness insights.
-
-- **CNN-based** skin condition detection with OpenCV and TensorFlow
-- ML-driven nutritional recommendations and body-vitals risk assessment
-- 85%+ accuracy across the analysis models
-
-**Stack:** Python · FastAPI · TensorFlow · Scikit-learn · OpenCV · React · MongoDB · Groq APIs
-
-[Repository →](REPLACE_WITH_VITALIS_REPO_URL)
+[View repository](REPLACE_WITH_METRO_REPO_URL)
 
 ---
 
-### 03 · Deadlock Toolkit
-`January 2026 – March 2026`
+### 02 · Vitalis AI — Personal Wellness Analyzer
 
-**Problem.** Deadlock is hard to understand from static textbook diagrams, because what matters is how system state changes.
+`Machine Learning` `Computer Vision` `AI-powered Application`
 
-**Approach.** An interactive platform to build a scenario, detect the deadlock, test safety and watch recovery step by step.
+An AI-based wellness platform that brings skin, nutrition, and body-vitals analysis together in one experience.
 
-- Live **Resource Allocation** and **Wait-For** graphs with cycle detection and Coffman condition analysis
-- **Banker’s Algorithm** with automatic Need and Available matrices and animated safe sequences
-- Recovery by process termination, checkpoint rollback or resource preemption, with priority-based victim selection
+- Integrated **three analysis engines** for skin, nutrition, and body-vitals evaluation.
+- Used CNN-based computer vision with OpenCV and TensorFlow for automated skin-condition classification.
+- Combined ML-driven nutritional recommendations with body-vitals risk assessment.
+- Project results report **85%+ model accuracy** on the evaluated dataset.
 
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · SVG
+**Stack:** Python · FastAPI · TensorFlow · OpenCV · Scikit-learn · CNNs · React · MongoDB · Groq APIs
 
-[Repository →](REPLACE_WITH_DEADLOCK_REPO_URL)
+[View repository](REPLACE_WITH_VITALIS_REPO_URL)
+
+---
+
+### 03 · Deadlock Toolkit — Interactive OS Deadlock Analysis
+
+`Operating Systems` `Graph Algorithms` `Interactive Visualization`
+
+An interactive platform for exploring deadlock conditions, checking system safety, and visualising recovery strategies.
+
+- Built live **Resource Allocation Graph** and **Wait-For Graph** visualisations with cycle detection and Coffman-condition analysis.
+- Implemented **Banker's Algorithm**, including automatic Need and Available matrix computation and safe-sequence execution.
+- Added recovery simulations for process termination, checkpoint rollback, and resource preemption.
+- Included priority-based victim selection and step-by-step state transitions.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · SVG · Banker’s Algorithm · Graph Cycle Detection
+
+[View repository](REPLACE_WITH_DEADLOCK_REPO_URL)
+
+---
 
 ## Problem Solving
 
-| LeetCode | Contest rating | HackerRank |
-| :---: | :---: | :---: |
-| **490+** problems solved | **1500+** | **5-Star** in Java |
-
-I enjoy the part after a solution works: finding the bottleneck, choosing a better data structure and being able to explain why it is faster.
+I enjoy solving algorithmic problems because they train me to reason about constraints, choose suitable data structures, and understand the trade-offs behind a solution.
 
 <div align="center">
 
-<a href="https://leetcode.com/u/_vijay_krishna_1/"><img src="https://leetcard.jacoblin.cool/_vijay_krishna_1?theme=dark&font=Inter" alt="LeetCode statistics" width="420" /></a>
+| LeetCode | Contest rating | HackerRank |
+|:---:|:---:|:---:|
+| **490+** solved | **1500+** | **5-Star Java** |
 
-[LeetCode](https://leetcode.com/u/_vijay_krishna_1/) · [HackerRank](https://www.hackerrank.com/profile/bvijaykrishnabvk)
+<a href="https://leetcode.com/u/_vijay_krishna_1/">
+  <img src="https://leetcard.jacoblin.cool/_vijay_krishna_1?theme=dark&font=JetBrains%20Mono&ext=contest" width="480" alt="LeetCode profile statistics" />
+</a>
+
+<br/>
+
+<a href="https://leetcode.com/u/_vijay_krishna_1/">LeetCode</a> ·
+<a href="https://www.hackerrank.com/profile/bvijaykrishnabvk">HackerRank</a>
 
 </div>
 
 ## Toolbox
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts" alt="Java, Python, C++, C, JavaScript, TypeScript" />
+**Languages**
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js, Tailwind CSS" />
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts" alt="Java, Python, C++, C, JavaScript, TypeScript" />
+</p>
 
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,express,nodejs" alt="FastAPI, Django, Express, Node.js" />
+**Frontend**
 
-**AI and Machine Learning**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js, Tailwind CSS" />
+</p>
 
-**Generative AI**<br/>
-`LLMs` `RAG Pipelines` `LangChain` `LangGraph` `AI Agents` `Vector Databases` `Prompt Engineering` `Claude`
+**Backend and APIs**
 
-**Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL, MongoDB" />
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,django,express,nodejs" alt="FastAPI, Django, Express.js, Node.js" />
+</p>
 
-**Developer Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,netlify" alt="Git, GitHub, VS Code, Docker, Vercel, Netlify" /> <img src="https://img.shields.io/badge/Jupyter-161B22?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter Notebook" />
+**AI, Machine Learning and Computer Vision**
 
-**Core Computer Science**<br/>
-`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` `System Design`
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="PyTorch, TensorFlow, Scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+</p>
+
+**Generative AI**
+
+`LLMs` · `RAG Pipelines` · `LangChain` · `LangGraph` · `Vector Databases` · `Prompt Engineering` · `AI Agents` · `Claude`
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" alt="MySQL, MongoDB, PostgreSQL" />
+</p>
+
+**Developer Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,netlify" alt="Git, GitHub, VS Code, Docker, Vercel, Netlify" />
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+</p>
+
+**Computer Science**
+
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` · `Computer Networks` · `System Design`
 
 ## Currently Exploring
 
-| Area | What I’m digging into |
-| --- | --- |
-| Machine and deep learning | Better evaluation, model architectures and behaviour on real-world data |
-| Generative AI | LLM applications, retrieval-augmented generation and agent workflows |
-| Backend engineering | API design, data modelling and reliability |
-| System design | Scalability, trade-offs and maintainable architecture |
+| Area | Current learning focus |
+|---|---|
+| Machine Learning & Deep Learning | Model behaviour, evaluation, architectures, and real-world data |
+| Generative AI | LLM applications, retrieval-augmented generation, and agent workflows |
+| Backend Engineering | API design, authentication, data modelling, and reliable services |
+| System Design | Scalability, architectural trade-offs, and maintainable systems |
 
-## How I Work
+## Engineering Mindset
 
 > I believe the best way to understand technology is to build with it.
 
-**Break it down.** Turn a vague problem into parts that can be tested.<br/>
-**Build it.** A working version teaches more than a perfect plan.<br/>
-**Read the failures.** Bugs and bad predictions show where my understanding is thin.<br/>
-**Improve it.** Measure, simplify and go again.
+- **Understand the problem.** Break an ambiguous requirement into smaller, testable parts.
+- **Build and experiment.** Turn concepts into working implementations and learn by doing.
+- **Investigate failures.** Use bugs, edge cases, and unexpected results to find gaps in my understanding.
+- **Iterate with purpose.** Measure what matters, simplify where possible, and improve the solution.
 
 ## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=bvijaykrishna000&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" height="165" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bvijaykrishna000&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" height="165" />
+<a href="https://github.com/bvijaykrishna000">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bvijaykrishna000&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/bvijaykrishna000">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bvijaykrishna000&layout=compact&theme=tokyonight&hide_border=true" alt="Most used GitHub languages" />
+</a>
 
-<img src="https://streak-stats.demolab.com/?user=bvijaykrishna000&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" width="495" />
+<br/>
+
+<a href="https://github.com/bvijaykrishna000">
+  <img width="495" src="https://streak-stats.demolab.com/?user=bvijaykrishna000&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</a>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/bvijaykrishna000/bvijaykrishna000/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 
 </div>
 
-## Education and Training
+## Education & Training
 
-- **B.Tech, Computer Science**, Lovely Professional University · CGPA 8.01
-- **AI-Driven MERN Stack Bootcamp** (DevOps and real-world projects), LPU · Grade A, 2026
-- **Certifications:** Oracle AI Foundations Associate · Infosys Springboard DBMS · Coding Tantra DSA
+- **B.Tech in Computer Science and Engineering** — Lovely Professional University · CGPA: **8.01** · 2024–Present
+- **AI-Driven MERN Stack Bootcamp: DevOps & Real-World Projects** — Centre for Professional Enhancement, LPU · **Grade A** · 2026
+
+**Certifications**
+- AI Foundations Associate — Oracle · March 2026
+- Database Management System — Infosys Springboard · July 2026
+- Data Structures and Algorithms — Coding Tantra · January 2025
 
 ---
 
 <div align="center">
 
-**Open to internships in Software Engineering, Machine Learning and Data Science.**
+### Let's connect and build something meaningful.
 
-[LinkedIn](https://linkedin.com/in/bvijay111/) · [GitHub](https://github.com/bvijaykrishna000) · [Email](mailto:bvijaykrishnabvk@gmail.com)
+**Open to opportunities in Software Engineering, Machine Learning, and AI.**
 
-<img src="https://komarev.com/ghpvc/?username=bvijaykrishna000&style=flat-square&color=2f81f7&label=Profile+views" alt="Profile views" />
+<a href="https://linkedin.com/in/bvijay111/">LinkedIn</a> ·
+<a href="https://github.com/bvijaykrishna000">GitHub</a> ·
+<a href="mailto:bvijaykrishnabvk@gmail.com">Email</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=bvijaykrishna000&style=flat-square&color=55D6BE&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
